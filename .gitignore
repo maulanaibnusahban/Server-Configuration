@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+
+*.pem
+*.key
+id_rsa
+id_ed25519
+maulana_uas
+
+*.sql
+*.sql.gz
+*.log
+
+authorized_keys
+known_hosts
+.shadow

@@ -1,0 +1,6 @@
+server {
+    listen 80;
+    server_name mail.maulana.local;
+
+    return 404;
+}

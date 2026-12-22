@@ -1,0 +1,16 @@
+$TTL    604800
+@       IN      SOA     maulana.local. admin.maulana.local. (
+                        2026101703
+                        604800
+                        86400
+                        2419200
+                        604800 )
+
+@       IN      NS      maulana.local.
+@       IN      A       192.168.165.9
+www     IN      A       192.168.165.9
+admin	IN	A	192.168.165.9
+mail	IN	A	192.168.165.9
+webmail	IN	A	192.168.165.9
+
+@	IN	MX	10 mail.maulana.local.

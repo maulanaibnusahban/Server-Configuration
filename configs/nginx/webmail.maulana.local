@@ -1,0 +1,31 @@
+server {
+    listen 80;
+    server_name webmail.maulana.local;
+
+    root /var/lib/roundcube;
+    index index.php;
+
+    location / {
+        try_files $uri $uri/ /index.php?$query_string;
+    }
+
+    location = /index.php {
+        include snippets/fastcgi-php.conf;
+        fastcgi_pass unix:/run/php/php8.3-fpm.sock;
+    }
+
+    location ~ ^/(config|temp|logs|SQL|bin|installer|vendor)(/|$) {
+        deny all;
+    }
+
+    location ~ \.php(?:/|$) {
+        deny all;
+    }
+
+    location ~ /\. {
+        deny all;
+    }
+
+    access_log /var/log/nginx/webmail.maulana.local.access.log;
+    error_log /var/log/nginx/webmail.maulana.local.error.log;
+}
