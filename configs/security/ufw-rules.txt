@@ -9,5 +9,5 @@ To                         Action      From
 53 on enp0s3               ALLOW IN    192.168.165.0/24          
 80/tcp on enp0s3           ALLOW IN    192.168.165.0/24          
 21/tcp on enp0s3           ALLOW IN    192.168.165.0/24          
-40000:40100/tcp on enp0s3  ALLOW IN    192.168.165.0/24          
+50000:50100/tcp on enp0s3  ALLOW IN    192.168.165.0/24
 
